@@ -1,0 +1,101 @@
+
+/* Configurações gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #121212;
+    color: #e0e0e0;
+    line-height: 1.6;
+    padding: 30px;
+}
+
+/* Container principal */
+.container {
+    max-width: 850px;
+    margin: auto;
+    background-color: #1e1e1e;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+}
+
+/* Caixa de alerta */
+.alerta {
+    background-color: #4a1717;
+    border: 2px solid #ff4444;
+    border-radius: 10px;
+    padding: 25px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.alerta h1 {
+    color: #ff5555;
+    margin-bottom: 10px;
+}
+
+.alerta p {
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* Seções */
+section {
+    margin-bottom: 30px;
+}
+
+section h2 {
+    color: #4da6ff;
+    margin-bottom: 12px;
+    border-bottom: 1px solid #444;
+    padding-bottom: 8px;
+}
+
+section p {
+    color: #cccccc;
+    margin-bottom: 12px;
+}
+
+/* Lista de orientações */
+ul {
+    padding-left: 25px;
+}
+
+ul li {
+    margin-bottom: 12px;
+    color: #d0d0d0;
+}
+
+ul li::marker {
+    color: #4da6ff;
+}
+
+/* Rodapé */
+footer {
+    text-align: center;
+    border-top: 1px solid #444;
+    padding-top: 20px;
+    color: #888;
+    font-size: 13px;
+}
+
+/* Responsividade */
+@media (max-width: 600px) {
+    body {
+        padding: 15px;
+    }
+
+    .container {
+        padding: 20px;
+    }
+
+    .alerta p {
+        font-size: 16px;
+    }
+}
